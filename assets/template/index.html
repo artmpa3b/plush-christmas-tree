@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plush Christmas tree</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { height: 100%; margin: 0; background: #fff; }
+  body { position: relative; overflow: hidden; }
+  #tree { position: absolute; inset: 0; width: 100%; height: 100%; outline: none; touch-action: pan-y; }
+  #tree:focus-visible { outline: 3px solid #1f7547; outline-offset: -6px; }
+  /* the tree is fitted into this box, its bottom edge is where the tree stands */
+  #stage { position: absolute; left: 6%; right: 6%; height: min(76%, 96vw); bottom: max(17%, calc(50% - 46vw)); pointer-events: none; }
+</style>
+</head>
+<body>
+<canvas id="tree" tabindex="0" role="img" aria-label="Plush green spiral Christmas tree. Click or press Enter to hang an ornament, eight ornaments light the garland. Hold and shake the tree, or press Backspace, to drop them. Drag a fallen ornament back onto the tree to hang it. The arrow keys turn the tree."></canvas>
+<div id="stage"></div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
